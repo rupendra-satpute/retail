@@ -1,0 +1,318 @@
+/* Responsive Design */
+@media (max-width: 900px) {
+    .nav-container {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 10px 0 10px;
+    }
+    .retailer-header nav ul {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .logo {
+        margin-bottom: 10px;
+    }
+    .brands {
+        padding: 30px 5vw 20px 5vw;
+    }
+    .about, .contact {
+        padding: 30px 5vw 20px 5vw;
+    }
+    .footer-links {
+        gap: 30px;
+        padding: 30px 10px 10px 10px;
+    }
+}
+
+@media (max-width: 600px) {
+    .nav-container {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 8px 4vw 0 4vw;
+    }
+    .retailer-header nav ul {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+    .logo {
+        height: 38px;
+        margin-bottom: 8px;
+    }
+    .hero {
+        padding: 30px 4vw 20px 4vw;
+    }
+    .hero-content h1 {
+        font-size: 1.5rem;
+    }
+    .hero-content p {
+        font-size: 1rem;
+    }
+    .cta-btn {
+        padding: 10px 18px;
+        font-size: 1rem;
+    }
+    .slider {
+        height: 38vw;
+        min-height: 120px;
+        margin: 20px auto;
+    }
+    .brand-logos {
+        gap: 14px;
+    }
+    .brand-logos img {
+        width: 70px;
+        height: 40px;
+        padding: 4px;
+    }
+    .about, .contact {
+        padding: 18px 4vw 10px 4vw;
+    }
+    .about p {
+        font-size: 0.98rem;
+    }
+    .footer-links {
+        flex-direction: column;
+        gap: 10px;
+        padding: 18px 4vw 8px 4vw;
+    }
+    .footer-links h4 {
+        font-size: 1rem;
+    }
+    .footer-links ul li a {
+        font-size: 0.95rem;
+    }
+    .footer-bottom {
+        font-size: 0.92rem;
+        padding: 8px 0;
+    }
+}
+/* Retailer Page CSS */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f7fafd;
+    color: #222;
+}
+
+.retailer-header {
+    background: #002244;
+}
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 30px;
+    height: 70px;
+}
+.logo {
+    height: 50px;
+    margin-right: 20px;
+}
+.retailer-header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 32px;
+}
+.retailer-header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.08rem;
+    letter-spacing: 0.5px;
+    transition: color 0.2s;
+}
+.retailer-header nav ul li a:hover {
+    color: #ff9800;
+}
+
+.hero {
+    background: linear-gradient(90deg, #003366 0%, #0055a5 100%);
+    color: #fff;
+    text-align: center;
+    padding: 70px 20px 60px 20px;
+}
+.hero-content h1 {
+    font-size: 2.8rem;
+    margin-bottom: 18px;
+}
+.hero-content p {
+    font-size: 1.25rem;
+    margin-bottom: 30px;
+}
+.cta-btn {
+    background: #ff9800;
+    color: #fff;
+    border: none;
+    padding: 14px 36px;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.cta-btn:hover {
+    background: #e65100;
+}
+
+.brands {
+    padding: 50px 20px 30px 20px;
+    background: #fff;
+}
+.brands h2 {
+    text-align: center;
+    margin-bottom: 32px;
+    color: #003366;
+}
+.brand-logos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 36px;
+}
+.brand-logos img {
+    width: 120px;
+    height: 80px;
+    object-fit: cover;
+    background: #f7fafd;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 10px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.brand-logos img:hover {
+    transform: scale(1.07) rotate(-2deg);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.16);
+}
+.slider{
+    width: 100%;
+    max-width: 100vw;
+    height: 48vw;
+    max-height: 700px;
+    min-height: 220px;
+    overflow: hidden;
+    margin: 40px auto;
+    border-radius: 16px;
+    box-shadow: 0 0 16px rgba(0,0,0,0.5);
+    position: relative;
+}
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1s ease;
+    z-index: 0;
+}
+.slide.active {
+    opacity: 1;
+    z-index: 1;
+}
+
+
+.about {
+    padding: 50px 20px 30px 20px;
+    background: #f7fafd;
+    text-align: center;
+}
+.about h2 {
+    color: #003366;
+    margin-bottom: 18px;
+}
+.about p {
+    max-width: 700px;
+    margin: 0 auto 18px auto;
+    color: #444;
+    font-size: 1.08rem;
+}
+.learn-more {
+    color: #ff9800;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.05rem;
+    transition: color 0.2s;
+}
+.learn-more:hover {
+    color: #e65100;
+}
+
+.contact {
+    padding: 40px 20px 30px 20px;
+    background: #fff;
+    text-align: center;
+}
+.contact h2 {
+    color: #003366;
+    margin-bottom: 18px;
+}
+.contact-info p {
+    font-size: 1.08rem;
+    margin: 8px 0;
+}
+.contact-info a {
+    color: #ff9800;
+    text-decoration: none;
+    font-weight: 500;
+}
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 60px;
+    background: #003366;
+    color: #fff;
+    padding: 40px 20px 20px 20px;
+}
+.footer-links h4 {
+    margin-bottom: 12px;
+    color: #ff9800;
+}
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.footer-links ul li {
+    margin-bottom: 8px;
+}
+.footer-links ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.2s;
+}
+.footer-links ul li a:hover {
+    color: #ff9800;
+}
+.footer-bottom {
+    background: #002244;
+    color: #fff;
+    text-align: center;
+    padding: 14px 0;
+    font-size: 0.98rem;
+}
+.footer-bottom a {
+    color: #ff9800;
+    text-decoration: none;
+    margin-left: 8px;
+}
+.footer-bottom a:hover {
+    text-decoration: underline;
+}
+.footer-bottom a:hover {
+    text-decoration: underline;
+}
